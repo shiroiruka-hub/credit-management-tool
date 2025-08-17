@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang = "ja">
+    <head>
+        <mata charset = "UTF-8"></mata>
+    <title>
+        mission_6-2
+    </title>
+    </head>
+    <body>
+        <h1 style = "font-size:40px; text-align:center;">単位数管理ツール</h1>
+        <div style = "border:2px solid white; text-align:center; font-size:30px;">基幹教育科目</div>
+        <div style = "border:2px solid white; padding:10px;"></div>
+        <div style = "border:2px solid black; padding:10px;">
+            <h2 style = "font-size: 20px; margin-top:0;">基幹教育セミナー</h2>
+            <div style = "height:2px;"></div>
+            <div style = "display: flex;">
+            <button onclick = "add('subjecttable1','sum1','lack1',1)" style = "width: 70px; height: 25px;">追加</button>
+            <table id = "subjecttable1" border = "1" style = "border-collapse: collapse; width: 1000px; writing-mode: horizontal-tb; text-align: center; margin-left: 50px;">
+                <tr style = "color: black;">
+                    <th>科目名</th>
+                    <th>単位数</th>
+                </tr>
+            </table>
+            </div>
+            <div style = "height:20px;"></div>
+            <span style = "font-size: 20px; margin-left: 130px;">必要単位:　1単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">取得単位:　<span id = "sum1">0</span>単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">不足単位:　<span id = "lack1">0</span>単位</span>
+        </div>
+        <div style = "height:20px;"></div>
+        <div style = "border:2px solid white; padding:10px;"></div>
+        <div style = "border:2px solid black; padding:10px;">
+            <h2 style = "font-size: 20px; margin-top:0;">課題協学科目</h2>
+            <div style = "height:2px;"></div>
+            <div style = "display: flex;">
+            <button onclick = "add('subjecttable2','sum2','lack2',2.5)" style = "width: 70px; height: 25px;">追加</button>
+            <table id = "subjecttable2" border = "1" style = "border-collapse: collapse; width: 1000px; writing-mode: horizontal-tb; text-align: center; margin-left: 50px;">
+                <tr style = "color: black;">
+                    <th>科目名</th>
+                    <th>単位数</th>
+                </tr>
+            </table>
+            </div>
+            <div style = "height:20px;"></div>
+            <span style = "font-size: 20px; margin-left: 130px;">必要単位:　2.5単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">取得単位:　<span id = "sum2">0</span>単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">不足単位:　<span id = "lack2">0</span>単位</span>
+        </div>
+        <div style = "height:20px;"></div>
+        <div style = "border:2px solid white; padding:10px;"></div>
+        <div style = "border:2px solid black; padding:10px;">
+            <h2 style = "font-size: 20px; margin-top:0;">言語文化科目</h2>
+            <div style = "height:2px;"></div>
+            <div style = "display: flex;">
+            <button onclick = "add('subjecttable3','sum3','lack3',12)" style = "width: 70px; height: 25px;">追加</button>
+            <table id = "subjecttable3" border = "1" style = "border-collapse: collapse; width: 1000px; writing-mode: horizontal-tb; text-align: center; margin-left: 50px;">
+                <tr style = "color: black;">
+                    <th>科目名</th>
+                    <th>単位数</th>
+                </tr>
+            </table>
+            </div>
+            <div style = "height:20px;"></div>
+            <span style = "font-size: 20px; margin-left: 130px;">必要単位:　12単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">取得単位:　<span id = "sum3">0</span>単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">不足単位:　<span id = "lack3">0</span>単位</span>
+        </div>
+        <div style = "height:20px;"></div>
+        <div style = "border:2px solid white; padding:10px;"></div>
+        <div style = "border:2px solid black; padding:10px;">
+            <h2 style = "font-size: 20px; margin-top:0;">文系ディシプリン科目</h2>
+            <div style = "height:2px;"></div>
+            <div style = "display: flex;">
+            <button onclick = "add('subjecttable4','sum4','lack4',8)" style = "width: 70px; height: 25px;">追加</button>
+            <table id = "subjecttable4" border = "1" style = "border-collapse: collapse; width: 1000px; writing-mode: horizontal-tb; text-align: center; margin-left: 50px;">
+                <tr style = "color: black;">
+                    <th>科目名</th>
+                    <th>単位数</th>
+                </tr>
+            </table>
+            </div>
+            <div style = "height:20px;"></div>
+            <span style = "font-size: 20px; margin-left: 130px;">必要単位:　8単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">取得単位:　<span id = "sum4">0</span>単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">不足単位:　<span id = "lack4">0</span>単位</span>
+        </div>
+        <div style = "height:20px;"></div>
+        <div style = "border:2px solid white; padding:10px;"></div>
+        <div style = "border:2px solid black; padding:10px;">
+            <h2 style = "font-size: 20px; margin-top:0;">理系ディシプリン科目</h2>
+            <div style = "height:2px;"></div>
+            <div style = "display: flex;">
+            <button onclick = "add('subjecttable5','sum5','lack5',10)" style = "width: 70px; height: 25px;">追加</button>
+            <table id = "subjecttable5" border = "1" style = "border-collapse: collapse; width: 1000px; writing-mode: horizontal-tb; text-align: center; margin-left: 50px;">
+                <tr style = "color: black;">
+                    <th>科目名</th>
+                    <th>単位数</th>
+                </tr>
+            </table>
+            </div>
+            <div style = "height:20px;"></div>
+            <span style = "font-size: 20px; margin-left: 130px;">必要単位:　10単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">取得単位:　<span id = "sum5">0</span>単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">不足単位:　<span id = "lack5">0</span>単位</span>
+        </div>
+        <div style = "height:20px;"></div>
+        <div style = "border:2px solid white; padding:10px;"></div>
+        <div style = "border:2px solid black; padding:10px;">
+            <h2 style = "font-size: 20px; margin-top:0;">健康・スポーツ科目</h2>
+            <div style = "height:2px;"></div>
+            <div style = "display: flex;">
+            <button onclick = "add('subjecttable6','sum6','lack6',1)" style = "width: 70px; height: 25px;">追加</button>
+            <table id = "subjecttable6" border = "1" style = "border-collapse: collapse; width: 1000px; writing-mode: horizontal-tb; text-align: center; margin-left: 50px;">
+                <tr style = "color: black;">
+                    <th>科目名</th>
+                    <th>単位数</th>
+                </tr>
+            </table>
+            </div>
+            <div style = "height:20px;"></div>
+            <span style = "font-size: 20px; margin-left: 130px;">必要単位:　1単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">取得単位:　<span id = "sum6">0</span>単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">不足単位:　<span id = "lack6">0</span>単位</span>
+        </div>
+        <div style = "height:20px;"></div>
+        <div style = "border:2px solid white; padding:10px;"></div>
+        <div style = "border:2px solid black; padding:10px;">
+            <h2 style = "font-size: 20px; margin-top:0;">総合科目</h2>
+            <div style = "height:2px;"></div>
+            <div style = "display: flex;">
+            <button onclick = "add('subjecttable7','sum7','lack7',1)" style = "width: 70px; height: 25px;">追加</button>
+            <table id = "subjecttable7" border = "1" style = "border-collapse: collapse; width: 1000px; writing-mode: horizontal-tb; text-align: center; margin-left: 50px;">
+                <tr style = "color: black;">
+                    <th>科目名</th>
+                    <th>単位数</th>
+                </tr>
+            </table>
+            </div>
+            <div style = "height:20px;"></div>
+            <span style = "font-size: 20px; margin-left: 130px;">必要単位:　1単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">取得単位:　<span id = "sum7">0</span>単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">不足単位:　<span id = "lack7">0</span>単位</span>
+        </div>
+        <div style = "height:20px;"></div>
+        <div style = "border:2px solid white; padding:10px;"></div>
+        <div style = "border:2px solid black; padding:10px;">
+            <h2 style = "font-size: 20px; margin-top:0;">高年次基幹教育科目</h2>
+            <div style = "height:2px;"></div>
+            <div style = "display: flex;">
+            <button onclick = "add('subjecttable8','sum8','lack8',2)" style = "width: 70px; height: 25px;">追加</button>
+            <table id = "subjecttable8" border = "1" style = "border-collapse: collapse; width: 1000px; writing-mode: horizontal-tb; text-align: center; margin-left: 50px;">
+                <tr style = "color: black;">
+                    <th>科目名</th>
+                    <th>単位数</th>
+                </tr>
+            </table>
+            </div>
+            <div style = "height:20px;"></div>
+            <span style = "font-size: 20px; margin-left: 130px;">必要単位:　2単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">取得単位:　<span id = "sum8">0</span>単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">不足単位:　<span id = "lack8">0</span>単位</span>
+        </div>
+        <div style = "height:20px;"></div>
+        <div style = "border:2px solid white; padding:10px;"></div>
+        <div style = "border:2px solid black; padding:10px;">
+            <h2 style = "font-size: 20px; margin-top:0;">サイバーセキュリティ科目</h2>
+            <div style = "height:2px;"></div>
+            <div style = "display: flex;">
+            <button onclick = "add('subjecttable9','sum9','lack9',1)" style = "width: 70px; height: 25px;">追加</button>
+            <table id = "subjecttable9" border = "1" style = "border-collapse: collapse; width: 1000px; writing-mode: horizontal-tb; text-align: center; margin-left: 50px;">
+                <tr style = "color: black;">
+                    <th>科目名</th>
+                    <th>単位数</th>
+                </tr>
+            </table>
+            </div>
+            <div style = "height:20px;"></div>
+            <span style = "font-size: 20px; margin-left: 130px;">必要単位:　1単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">取得単位:　<span id = "sum9">0</span>単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">不足単位:　<span id = "lack9">0</span>単位</span>
+        </div>
+        <div style = "height:20px;"></div>
+        <div style = "border:2px solid white; text-align:center; font-size:30px;">専攻教育科目</div>
+        <div style = "border:2px solid white; padding:10px;"></div>
+        <div style = "border:2px solid black; padding:10px;">
+            <h2 style = "font-size: 20px; margin-top:0;">基本科目</h2>
+            <div style = "height:2px;"></div>
+            <div style = "display: flex;">
+            <button onclick = "add('subjecttable10','sum10','lack10',28)" style = "width: 70px; height: 25px;">追加</button>
+            <table id = "subjecttable10" border = "1" style = "border-collapse: collapse; width: 1000px; writing-mode: horizontal-tb; text-align: center; margin-left: 50px;">
+                <tr style = "color: black;">
+                    <th>科目名</th>
+                    <th>単位数</th>
+                </tr>
+            </table>
+            </div>
+            <div style = "height:20px;"></div>
+            <span style = "font-size: 20px; margin-left: 130px;">必要単位:　28単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">取得単位:　<span id = "sum10">0</span>単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">不足単位:　<span id = "lack10">0</span>単位</span>
+        </div>
+        <div style = "height:20px;"></div>
+        <div style = "border:2px solid white; padding:10px;"></div>
+        <div style = "border:2px solid black; padding:10px;">
+            <h2 style = "font-size: 20px; margin-top:0;">選択必修科目</h2>
+            <div style = "height:2px;"></div>
+            <div style = "display: flex;">
+            <button onclick = "add('subjecttable11','sum11','lack11',30)" style = "width: 70px; height: 25px;">追加</button>
+            <table id = "subjecttable11" border = "1" style = "border-collapse: collapse; width: 1000px; writing-mode: horizontal-tb; text-align: center; margin-left: 50px;">
+                <tr style = "color: black;">
+                    <th>科目名</th>
+                    <th>単位数</th>
+                </tr>
+            </table>
+            </div>
+            <div style = "height:20px;"></div>
+            <span style = "font-size: 20px; margin-left: 130px;">必要単位:　30単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">取得単位:　<span id = "sum11">0</span>単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">不足単位:　<span id = "lack11">0</span>単位</span>
+        </div>
+        <div style = "height:20px;"></div>
+        <div style = "border:2px solid white; padding:10px;"></div>
+        <div style = "border:2px solid black; padding:10px;">
+            <h2 style = "font-size: 20px; margin-top:0;">自由選択科目</h2>
+            <div style = "height:2px;"></div>
+            <div style = "display: flex;">
+            <button onclick = "add('subjecttable12','sum12','lack12',20)" style = "width: 70px; height: 25px;">追加</button>
+            <table id = "subjecttable12" border = "1" style = "border-collapse: collapse; width: 1000px; writing-mode: horizontal-tb; text-align: center; margin-left: 50px;">
+                <tr style = "color: black;">
+                    <th>科目名</th>
+                    <th>単位数</th>
+                </tr>
+            </table>
+            </div>
+            <div style = "height:20px;"></div>
+            <span style = "font-size: 20px; margin-left: 130px;">必要単位:　20単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">取得単位:　<span id = "sum12">0</span>単位</span>
+            <span style = "font-size: 20px; margin-left: 130px;">不足単位:　<span id = "lack12">0</span>単位</span>
+            <script src = "mission_6-2_org.js"></script>
+    </body>
+</html>
